@@ -17,8 +17,8 @@ import time
 
 RESOURCE_GROUP_NAME = "Nitrokey-Connector-RG"
 
-REPO_OWNER = "AdityaMitra5102"
-REPO = "Nitrokey-Connector"
+REPO_OWNER = "Nitrokey"
+REPO = "nitrokey-entra-connector"
 BRANCH = "main"
 
 APP_URL = f"https://github.com/{REPO_OWNER}/{REPO}"
